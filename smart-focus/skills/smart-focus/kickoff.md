@@ -33,7 +33,7 @@ Work these out before asking anything:
 Send one message, shaped like this:
 
 ```
-smart-focus v0.1.0: kickoff
+smart-focus v0.1.1: kickoff
 1. Session name: 1234 Login rate limit            (default; rename?)
 2. Model: Claude Sonnet 4.6                       (detected; correct?)
 3. Context size: ?                                (as Copilot gives this model, e.g. 200K)

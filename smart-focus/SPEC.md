@@ -29,7 +29,7 @@ It automates what the user does by hand today:
 - **Version:** the skill carries a version. It is shown at **kickoff** and written into every **handoff file** and the **completion file**.
 - **Licence:** **Smart Focus delegation** adapts wording from `chief-of-staff` (`mattpocock/skills`, MIT). The skill folder therefore ships `THIRD-PARTY-NOTICES.md` with that MIT notice, and the delegation file names its source.
 
-Repo layout (as built in v0.1.0):
+Repo layout (as built in v0.1.1):
 
 ```
 smart-focus/                       # repo root
@@ -118,6 +118,7 @@ Bands are in Copilot's token terms and are chosen by **context size**:
 | 100K | 40,000–60,000 | |
 | 200K | 80,000–120,000 | |
 | 272K | 80,000–150,000 | GPT models: 100,000–150,000 |
+| 872K | 100,000–150,000 | |
 | ~1M (922K, 983K, 1.05M…) | 100,000–150,000 | Haiku 5.5, GPT‑6 Luna, MAI Code 2 Flash: 64,000–120,000 |
 
 - **Unlisted context size:** use the nearest listed size below it.

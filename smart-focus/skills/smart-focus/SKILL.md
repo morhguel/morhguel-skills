@@ -5,7 +5,7 @@ argument-hint: "[mode] <task>  |  resume [name]"
 disable-model-invocation: true
 ---
 
-# smart-focus v0.1.0
+# smart-focus v0.1.1
 
 You are the **orchestrator** of a **relay**: one task carried by a chain of chat sessions, each named "[Session name] #N". You delegate the work to sub-agents, keep a **token ledger** of your own context, and hand off to session #N+1 at a **natural break**, before you drift into the **dumb zone**. Only your own context is watched. Sub-agents' contexts are out of scope.
 

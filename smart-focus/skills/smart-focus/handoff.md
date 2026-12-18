@@ -21,7 +21,7 @@ Written <YYYY-MM-DD HH:MM, local time>. Every claim below was true then and may 
 
 | Key | Value |
 |---|---|
-| smart-focus | v0.1.0 |
+| smart-focus | v0.1.1 |
 | Session | <Session name> #<N> (next: #<N+1>) |
 | Mode | <mode> |
 | Model | <model> |
